@@ -1,0 +1,19 @@
+{
+  "branch": "main",
+  "depends_recipe": "",
+  "description_control": "manage logos to display at boottime or radiomode",
+  "description_recipe": "manage logos to display at boottime or radiomode",
+  "history_source_dir": "logomanager",
+  "internal_package_name": "enigma2-plugin-extensions-logomanager",
+  "module_dir_name": "LogoManager",
+  "output_subdir": "logomanager",
+  "package_name": "enigma2-plugin-extensions-logomanager",
+  "plugin_src_rel": "logomanager",
+  "python_package": "LogoManager",
+  "rdepends_recipe": "",
+  "replaces": "",
+  "repo_name": "LogoManager",
+  "rrecommends": "",
+  "rreplaces": "",
+  "selected_from_plugin_list": true
+}
